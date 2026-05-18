@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Item</title>
+
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'css/detalhe.css' %}">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Header Superior -->
+        <header class="top-header">
+            <div class="header-left">
+                <button class="menu-toggle">☰</button>
+                <h1 class="logo">Sistema de Catálogo</h1>
+            </div>
+            <div class="header-right">
+                <div class="user-info">
+                    <span class="user-name">Usuário</span>
+                    <div class="user-avatar">👤</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Menu Lateral -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <a href="{% url 'filmes:home' %}" class="nav-item">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-text">Dashboard</span>
+                </a>
+                <a href="{% url 'filmes:lista' %}" class="nav-item active">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-text">Lista de Itens</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">➕</span>
+                    <span class="nav-text">Adicionar Novo</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-text">Relatórios</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-text">Configurações</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <div class="content-header">
+                <div class="breadcrumb">
+                    <a href="{% url 'filmes:home' %}">Início</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <a href="{% url 'filmes:lista' %}">Lista</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-current">Detalhes</span>
+                </div>
+            </div>
+
+            <div class="detail-container">
+                <div class="detail-hero">
+                    <div class="detail-hero-content">
+                        <h1 class="detail-title">La La Land: Cantando Estações</h1>
+                        <span class="detail-badge">Musical</span>
+                    </div>
+                    <div class="detail-hero-actions">
+                        <button class="btn btn-secondary">✏️ Editar</button>
+                        <button class="btn btn-danger">🗑️ Excluir</button>
+                    </div>
+                </div>
+
+                <div class="detail-content">
+                    <div class="detail-section">
+                        <h3 class="section-title">
+                            <span class="section-icon">📋</span>
+                            Informações Principais
+                        </h3>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="info-label">Ano de Lançamento:</span>
+                                <span class="info-value">2016</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Diretor:</span>
+                                <span class="info-value">Damien Chazelle</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Elenco Principal:</span>
+                                <span class="info-value">Emma Stone e Ryan Gosling</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Tempo de Duração:</span>
+                                <span class="info-value">129 mins</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3 class="section-title">
+                            <span class="section-icon">📝</span>
+                            Descrição
+                        </h3>
+                        <div class="description-box">
+                            <p>
+                                La La Land acompanha a história de Mia, uma atriz em busca do sucesso,
+                                e Sebastian, um pianista apaixonado por jazz. Enquanto perseguem seus
+                                sonhos em Los Angeles, os dois vivem um romance marcado por música,
+                                dança e desafios profissionais.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3 class="section-title">
+                            <span class="section-icon">ℹ️</span>
+                            Informações Adicionais
+                        </h3>
+                        <ul class="info-list">
+                            <li>Vencedor de 6 Oscars</li>
+                            <li>Trilha sonora premiada mundialmente</li>
+                            <li>Filme indicado a 14 categorias do Oscar</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="detail-footer">
+                    <a href="{% url 'filmes:lista' %}" class="btn btn-outline">← Voltar para Lista</a>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
